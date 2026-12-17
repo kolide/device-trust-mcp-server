@@ -789,6 +789,17 @@ ENDPOINTS: list[EndpointSpec] = [
         path="/insights/ai/integrations/{serverName}",
         api_versions=frozenset({"2026-04-07"}),
     ),
+
+    # --- AUTO-GENERATED: review & refine (scripts/sync_endpoints.py) ---
+    EndpointSpec(
+        name="list_insights_ai_integrations_connections",
+        description="Fetch a list of AI Insights integration connections",
+        method="GET",
+        path="/insights/ai/integrations/{serverName}/connections",
+        paginated=True,
+        searchable_fields=["person_name", "host_app_name", "transport", "last_detected"],
+        api_versions=frozenset({"2026-04-07"}),
+    ),
 ]
 
 _SUPPORTED_VERSIONS_SET = frozenset(SUPPORTED_KOLIDE_API_VERSIONS)
